@@ -1,0 +1,855 @@
+2026-04-07 22:17:45,682 - app - INFO - Logging configured with level: INFO
+2026-04-07 22:18:04,873 - app - INFO - Logging configured with level: INFO
+2026-04-11 10:03:49,544 - app - INFO - Logging configured with level: INFO
+2026-04-11 10:03:56,865 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-04-11 10:03:56,865 - middleware - ERROR - Unhandled error: 1 validation error for HealthResponse
+timestamp
+  Input should be a valid string [type=string_type, input_value=1775882036.865083, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 34, in health_check
+    response = HealthResponse(
+        status=overall_status,
+    ...<3 lines>...
+        uptime=time.time()  # TODO: Track actual uptime
+    )
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for HealthResponse
+timestamp
+  Input should be a valid string [type=string_type, input_value=1775882036.865083, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2026-04-11 10:03:56,868 - middleware - INFO - Response: 200 in 0.003s
+2026-04-11 10:03:56,868 - app - ERROR - Exception on /api/health [GET]
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 285, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 256, in wrapper
+    response = f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 241, in wrapper
+    response.headers['X-Content-Type-Options'] = 'nosniff'
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'headers'
+2026-04-11 10:03:56,869 - app - ERROR - Internal server error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2026-04-11 11:45:15,329 - app - INFO - Logging configured with level: INFO
+2026-04-11 11:45:15,331 - app - INFO - Logging configured with level: INFO
+2026-04-11 11:46:38,383 - app - INFO - Logging configured with level: INFO
+2026-04-11 11:46:55,773 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-04-11 11:46:55,773 - middleware - ERROR - Unhandled error: 1 validation error for HealthResponse
+timestamp
+  Input should be a valid string [type=string_type, input_value=1775888215.773736, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 34, in health_check
+    response = HealthResponse(
+        status=overall_status,
+    ...<3 lines>...
+        uptime=time.time()  # TODO: Track actual uptime
+    )
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for HealthResponse
+timestamp
+  Input should be a valid string [type=string_type, input_value=1775888215.773736, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2026-04-11 11:46:55,777 - middleware - INFO - Response: 200 in 0.003s
+2026-04-11 11:46:55,777 - app - ERROR - Exception on /api/health [GET]
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 285, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 256, in wrapper
+    response = f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 241, in wrapper
+    response.headers['X-Content-Type-Options'] = 'nosniff'
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'headers'
+2026-04-11 11:46:55,778 - app - ERROR - Internal server error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2026-04-11 11:48:25,022 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-04-11 11:48:25,022 - middleware - ERROR - Unhandled error: 1 validation error for HealthResponse
+timestamp
+  Input should be a valid string [type=string_type, input_value=1775888305.022353, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 34, in health_check
+    response = HealthResponse(
+        status=overall_status,
+    ...<3 lines>...
+        uptime=time.time()  # TODO: Track actual uptime
+    )
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for HealthResponse
+timestamp
+  Input should be a valid string [type=string_type, input_value=1775888305.022353, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2026-04-11 11:48:25,023 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 11:48:25,023 - app - ERROR - Exception on /api/health [GET]
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 285, in wrapper
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 256, in wrapper
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 241, in wrapper
+    if isinstance(response, tuple):
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'headers'
+2026-04-11 11:48:25,023 - app - ERROR - Internal server error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2026-04-11 11:55:35,821 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-04-11 11:55:35,821 - middleware - ERROR - Unhandled error: 1 validation error for HealthResponse
+timestamp
+  Input should be a valid string [type=string_type, input_value=1775888735.8217118, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 34, in health_check
+    response = HealthResponse(
+        status=overall_status,
+    ...<3 lines>...
+        uptime=time.time()  # TODO: Track actual uptime
+    )
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for HealthResponse
+timestamp
+  Input should be a valid string [type=string_type, input_value=1775888735.8217118, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2026-04-11 11:55:35,823 - middleware - INFO - Response: 200 in 0.002s
+2026-04-11 11:55:35,823 - app - ERROR - Exception on /api/health [GET]
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 285, in wrapper
+    f = security_headers()(f)
+               ~~~~~~~~~~~^^^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 256, in wrapper
+    response.headers['Content-Security-Policy'] = "default-src 'self'"
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 241, in wrapper
+    if isinstance(response, tuple):
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'headers'
+2026-04-11 11:55:35,824 - app - ERROR - Internal server error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2026-04-11 11:56:46,347 - app - INFO - Logging configured with level: INFO
+2026-04-11 12:48:56,906 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-04-11 12:48:56,906 - middleware - ERROR - Unhandled error: name 'datetime' is not defined
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 36, in health_check
+    timestamp=datetime.now().isoformat(),
+              ^^^^^^^^
+NameError: name 'datetime' is not defined. Did you forget to import 'datetime'?
+2026-04-11 12:48:56,908 - middleware - INFO - Response: 200 in 0.003s
+2026-04-11 12:48:56,908 - app - ERROR - Exception on /api/health [GET]
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 295, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 269, in wrapper
+    response.headers['Cache-Control'] = f'public, max-age={max_age}'
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'headers'
+2026-04-11 12:48:56,909 - app - ERROR - Internal server error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2026-04-11 12:52:20,724 - app - INFO - Logging configured with level: INFO
+2026-04-11 12:52:47,041 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-04-11 12:52:47,041 - middleware - INFO - Response: 200 in 0.000s
+2026-04-11 12:53:55,917 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 12:54:13,712 - services - ERROR - Chat processing error: name 'start_time' is not defined
+2026-04-11 12:54:13,716 - middleware - ERROR - Unhandled error: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="name 'start_time' is not defined", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 89, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 122, in chat
+    return jsonify(ErrorResponse(
+                   ~~~~~~~~~~~~~^
+        error="Failed to process chat request",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        code=500,
+        ^^^^^^^^^
+        details=str(e)
+        ^^^^^^^^^^^^^^
+    ).dict()), 500
+    ^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="name 'start_time' is not defined", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+2026-04-11 12:54:13,720 - middleware - INFO - Response: 200 in 17.803s
+2026-04-11 12:54:51,817 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 12:55:06,237 - services - ERROR - RAG processing error: [Errno 32] Broken pipe
+2026-04-11 12:55:07,309 - services - ERROR - Chat processing error: name 'start_time' is not defined
+2026-04-11 12:55:07,312 - middleware - ERROR - Unhandled error: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="name 'start_time' is not defined", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 89, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 122, in chat
+    return jsonify(ErrorResponse(
+                   ~~~~~~~~~~~~~^
+        error="Failed to process chat request",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        code=500,
+        ^^^^^^^^^
+        details={"error": str(e)}
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).dict()), 500
+    ^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="name 'start_time' is not defined", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+2026-04-11 12:55:07,315 - middleware - INFO - Response: 200 in 15.498s
+2026-04-11 12:57:32,911 - app - INFO - Logging configured with level: INFO
+2026-04-11 12:59:51,319 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 13:00:08,589 - middleware - INFO - Response: 200 in 17.270s
+2026-04-11 13:00:50,083 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 13:00:50,084 - middleware - ERROR - Unhandled error: 'APIConfig' object has no attribute 'capabilities'
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 70, in get_config_endpoint
+    capabilities=config.api.capabilities,
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'APIConfig' object has no attribute 'capabilities'
+2026-04-11 13:00:50,086 - middleware - INFO - Response: 200 in 0.003s
+2026-04-11 13:00:50,118 - middleware - INFO - Request: GET /api/agents from 127.0.0.1
+2026-04-11 13:00:50,118 - middleware - INFO - Response: 200 in 0.000s
+2026-04-11 13:00:53,447 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-04-11 13:00:54,383 - middleware - INFO - Request: POST /api/compounds from 127.0.0.1
+2026-04-11 13:00:55,448 - services - ERROR - Compound search error: unsupported operand type(s) for +=: 'NoneType' and 'int'
+2026-04-11 13:00:55,449 - middleware - ERROR - Unhandled error: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="unsupported operand type...=: 'NoneType' and 'int'", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 89, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 236, in search_compounds
+    return jsonify(ErrorResponse(
+                   ~~~~~~~~~~~~~^
+        error="Failed to search compounds",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        code=500,
+        ^^^^^^^^^
+        details=str(e)
+        ^^^^^^^^^^^^^^
+    ).dict()), 500
+    ^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="unsupported operand type...=: 'NoneType' and 'int'", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+2026-04-11 13:00:55,455 - middleware - INFO - Response: 200 in 1.072s
+2026-04-11 13:01:09,802 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 13:01:24,497 - services - ERROR - RAG processing error: [Errno 32] Broken pipe
+2026-04-11 13:01:25,703 - middleware - INFO - Response: 200 in 15.901s
+2026-04-11 13:01:53,646 - services - ERROR - RAG search error: [Errno 32] Broken pipe
+2026-04-11 13:01:53,648 - middleware - ERROR - Unhandled error: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="unsupported operand type...=: 'NoneType' and 'int'", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 89, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 209, in search_rag
+    return jsonify(ErrorResponse(
+                   ~~~~~~~~~~~~~^
+        error="Failed to search RAG database",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        code=500,
+        ^^^^^^^^^
+        details=str(e)
+        ^^^^^^^^^^^^^^
+    ).dict()), 500
+    ^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="unsupported operand type...=: 'NoneType' and 'int'", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+2026-04-11 13:01:53,653 - middleware - INFO - Response: 200 in 60.206s
+2026-04-11 13:02:08,487 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-04-11 13:02:16,904 - middleware - INFO - Request: POST /api/compounds from 127.0.0.1
+2026-04-11 13:02:18,766 - services - ERROR - Compound search error: unsupported operand type(s) for +=: 'NoneType' and 'int'
+2026-04-11 13:02:18,767 - middleware - ERROR - Unhandled error: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="unsupported operand type...=: 'NoneType' and 'int'", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 89, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 236, in search_compounds
+    return jsonify(ErrorResponse(
+                   ~~~~~~~~~~~~~^
+        error="Failed to search compounds",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        code=500,
+        ^^^^^^^^^
+        details=str(e)
+        ^^^^^^^^^^^^^^
+    ).dict()), 500
+    ^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="unsupported operand type...=: 'NoneType' and 'int'", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+2026-04-11 13:02:18,771 - middleware - INFO - Response: 200 in 1.868s
+2026-04-11 13:03:02,321 - services - ERROR - RAG search error: [Errno 32] Broken pipe
+2026-04-11 13:03:02,323 - middleware - ERROR - Unhandled error: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="unsupported operand type...=: 'NoneType' and 'int'", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 89, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 209, in search_rag
+    return jsonify(ErrorResponse(
+                   ~~~~~~~~~~~~~^
+        error="Failed to search RAG database",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        code=500,
+        ^^^^^^^^^
+        details=str(e)
+        ^^^^^^^^^^^^^^
+    ).dict()), 500
+    ^
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/env/lib/python3.13/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for ErrorResponse
+details
+  Input should be a valid dictionary [type=dict_type, input_value="unsupported operand type...=: 'NoneType' and 'int'", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/dict_type
+2026-04-11 13:03:02,326 - middleware - INFO - Response: 200 in 53.839s
+2026-04-11 13:03:07,018 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 13:03:07,019 - middleware - ERROR - Unhandled error: 'APIConfig' object has no attribute 'capabilities'
+Traceback (most recent call last):
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/middleware/__init__.py", line 180, in wrapper
+    return f(*args, **kwargs)
+  File "/Users/aishwaryaadepu/Bioinformatics_AiAgent/app/backend/api/__init__.py", line 70, in get_config_endpoint
+    capabilities=config.api.capabilities,
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'APIConfig' object has no attribute 'capabilities'
+2026-04-11 13:03:07,020 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 13:05:59,447 - app - INFO - Logging configured with level: INFO
+2026-04-11 13:06:03,526 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 13:06:03,528 - middleware - INFO - Response: 200 in 0.002s
+2026-04-11 13:06:10,671 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 13:06:27,466 - middleware - INFO - Response: 200 in 16.796s
+2026-04-11 13:06:34,942 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 13:06:34,943 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 13:06:34,971 - middleware - INFO - Request: GET /api/agents from 127.0.0.1
+2026-04-11 13:06:34,972 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 13:07:05,250 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 13:07:21,212 - middleware - INFO - Response: 200 in 15.962s
+2026-04-11 13:07:31,622 - middleware - INFO - Request: POST /api/compounds from 127.0.0.1
+2026-04-11 13:07:32,458 - services - ERROR - Compound search error: unsupported operand type(s) for +=: 'NoneType' and 'int'
+2026-04-11 13:07:32,459 - middleware - INFO - Response: 200 in 0.837s
+2026-04-11 13:08:05,612 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 13:08:22,265 - middleware - INFO - Response: 200 in 16.652s
+2026-04-11 13:08:31,224 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-04-11 13:08:35,539 - middleware - INFO - Request: POST /api/compounds from 127.0.0.1
+2026-04-11 13:08:36,326 - services - ERROR - Compound search error: unsupported operand type(s) for +=: 'NoneType' and 'int'
+2026-04-11 13:08:36,327 - middleware - INFO - Response: 200 in 0.788s
+2026-04-11 13:09:27,287 - services - ERROR - RAG search error: unsupported operand type(s) for +=: 'NoneType' and 'int'
+2026-04-11 13:09:27,287 - middleware - INFO - Response: 200 in 56.063s
+2026-04-11 13:13:22,068 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 13:13:22,069 - middleware - INFO - Response: 200 in 0.000s
+2026-04-11 13:13:22,094 - middleware - INFO - Request: GET /api/agents from 127.0.0.1
+2026-04-11 13:13:22,095 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 13:24:22,785 - app - INFO - Logging configured with level: INFO
+2026-04-11 13:24:41,624 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 13:24:41,626 - middleware - INFO - Response: 200 in 0.002s
+2026-04-11 13:24:41,650 - middleware - INFO - Request: GET /api/agents from 127.0.0.1
+2026-04-11 13:24:41,651 - middleware - INFO - Response: 200 in 0.002s
+2026-04-11 18:56:15,423 - app - INFO - Logging configured with level: INFO
+2026-04-11 18:59:38,310 - app - INFO - Logging configured with level: INFO
+2026-04-11 19:00:35,156 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 19:00:35,159 - middleware - INFO - Response: 200 in 0.003s
+2026-04-11 19:00:35,183 - middleware - INFO - Request: GET /api/agents from 127.0.0.1
+2026-04-11 19:00:35,183 - middleware - INFO - Response: 200 in 0.000s
+2026-04-11 19:00:56,130 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 19:01:13,579 - middleware - INFO - Response: 200 in 17.449s
+2026-04-11 19:02:07,417 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-04-11 19:03:06,469 - services - ERROR - RAG search error: unsupported operand type(s) for +=: 'NoneType' and 'int'
+2026-04-11 19:03:06,470 - middleware - INFO - Response: 200 in 59.053s
+2026-04-11 19:03:17,117 - middleware - INFO - Request: POST /api/compounds from 127.0.0.1
+2026-04-11 19:03:18,457 - services - ERROR - Compound search error: unsupported operand type(s) for +=: 'NoneType' and 'int'
+2026-04-11 19:03:18,459 - middleware - INFO - Response: 200 in 1.342s
+2026-04-11 19:03:25,550 - middleware - INFO - Request: POST /api/papers from 127.0.0.1
+2026-04-11 19:03:30,087 - middleware - INFO - Request: GET /api/memory from 127.0.0.1
+2026-04-11 19:03:30,087 - middleware - INFO - Response: 200 in 0.000s
+2026-04-11 19:03:38,037 - services - ERROR - Paper search error: unsupported operand type(s) for +=: 'NoneType' and 'int'
+2026-04-11 19:03:38,038 - middleware - INFO - Response: 200 in 12.488s
+2026-04-11 19:30:20,124 - app - INFO - Logging configured with level: INFO
+2026-04-11 19:33:26,016 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 19:33:26,017 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 19:33:56,356 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 19:33:56,436 - services - WARNING - PubMed search failed: get_pubmed() got an unexpected keyword argument 'max_results'
+2026-04-11 19:33:57,328 - services - ERROR - Error processing chat request: 1 validation error for Action
+result
+  Input should be a valid string [type=string_type, input_value=['2IGR', '1VM2', '1DSF', '1VM4', '1X95'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2026-04-11 19:33:57,328 - middleware - INFO - Response: 200 in 0.972s
+2026-04-11 19:33:59,348 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 19:33:59,351 - services - WARNING - PubMed search failed: get_pubmed() got an unexpected keyword argument 'max_results'
+2026-04-11 19:34:00,136 - services - ERROR - Error processing chat request: 1 validation error for Action
+result
+  Input should be a valid string [type=string_type, input_value=['2IGR', '1VM2', '1DSF', '1VM4', '1X95'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2026-04-11 19:34:00,136 - middleware - INFO - Response: 200 in 0.788s
+2026-04-11 19:34:04,153 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 19:34:04,155 - services - WARNING - PubMed search failed: get_pubmed() got an unexpected keyword argument 'max_results'
+2026-04-11 19:34:05,285 - services - ERROR - Error processing chat request: 1 validation error for Action
+result
+  Input should be a valid string [type=string_type, input_value=['2IGR', '1VM2', '1DSF', '1VM4', '1X95'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2026-04-11 19:34:05,286 - middleware - INFO - Response: 200 in 1.132s
+2026-04-11 19:34:10,315 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-04-11 19:34:10,316 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 19:34:11,800 - middleware - INFO - Request: POST /api/papers from 127.0.0.1
+2026-04-11 19:34:11,801 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 19:34:12,400 - middleware - INFO - Request: POST /api/compounds from 127.0.0.1
+2026-04-11 19:34:12,400 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 19:34:13,317 - middleware - INFO - Request: GET /api/memory from 127.0.0.1
+2026-04-11 19:34:13,318 - middleware - INFO - Response: 200 in 0.000s
+2026-04-11 19:54:16,964 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:04:43,829 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:06:46,083 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:11:53,589 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 20:11:53,591 - middleware - INFO - Response: 200 in 0.002s
+2026-04-11 20:12:07,845 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:12:11,665 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:12:11,665 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:12:11,665 - middleware - INFO - Response: 200 in 3.820s
+2026-04-11 20:12:13,682 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:12:17,052 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:12:17,052 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:12:17,053 - middleware - INFO - Response: 200 in 3.371s
+2026-04-11 20:12:21,070 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:12:23,954 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:12:23,954 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:12:23,954 - middleware - INFO - Response: 200 in 2.884s
+2026-04-11 20:17:15,255 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:19:05,834 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 20:19:05,835 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 20:19:17,944 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:19:20,683 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:19:20,683 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:19:20,684 - middleware - INFO - Response: 200 in 2.740s
+2026-04-11 20:19:22,699 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:19:26,985 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:19:26,985 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:19:26,985 - middleware - INFO - Response: 200 in 4.286s
+2026-04-11 20:19:31,002 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:19:32,360 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-04-11 20:19:32,360 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 20:19:33,576 - middleware - INFO - Request: GET /api/memory from 127.0.0.1
+2026-04-11 20:19:33,576 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 20:19:34,160 - middleware - INFO - Request: POST /api/papers from 127.0.0.1
+2026-04-11 20:19:34,161 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 20:19:34,675 - middleware - INFO - Request: POST /api/compounds from 127.0.0.1
+2026-04-11 20:19:34,676 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 20:19:35,357 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-04-11 20:19:35,358 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 20:19:36,168 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:19:36,168 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:19:36,168 - middleware - INFO - Response: 200 in 5.167s
+2026-04-11 20:19:49,226 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:19:53,055 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:19:53,055 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:19:53,055 - middleware - INFO - Response: 200 in 3.829s
+2026-04-11 20:19:55,070 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:20:14,037 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:20:14,037 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:20:14,037 - middleware - INFO - Response: 200 in 18.967s
+2026-04-11 20:20:18,053 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:20:23,898 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:20:23,898 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:20:23,898 - middleware - INFO - Response: 200 in 5.845s
+2026-04-11 20:23:06,753 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:23:09,955 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:23:09,955 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:23:09,955 - middleware - INFO - Response: 200 in 3.202s
+2026-04-11 20:23:11,969 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:23:14,392 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:23:14,392 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:23:14,393 - middleware - INFO - Response: 200 in 2.423s
+2026-04-11 20:23:18,410 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:23:20,871 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:23:20,872 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:23:20,872 - middleware - INFO - Response: 200 in 2.462s
+2026-04-11 20:24:10,030 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 20:24:10,031 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 20:24:23,661 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:24:26,369 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:24:26,369 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:24:26,369 - middleware - INFO - Response: 200 in 2.708s
+2026-04-11 20:24:28,387 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:24:30,872 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:24:30,872 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:24:30,872 - middleware - INFO - Response: 200 in 2.485s
+2026-04-11 20:24:34,890 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:24:37,701 - services - ERROR - AI response generation failed: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:24:37,701 - services - ERROR - Error processing chat request: name 'pubmed' is not defined
+2026-04-11 20:24:37,701 - middleware - INFO - Response: 200 in 2.811s
+2026-04-11 20:37:39,154 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:40:07,883 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:41:51,809 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:43:20,482 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:44:53,882 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:47:17,549 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:53:22,660 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:53:42,601 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 20:53:42,603 - middleware - INFO - Response: 200 in 0.002s
+2026-04-11 20:53:55,401 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:53:58,636 - services - ERROR - Error processing chat request: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:53:58,638 - middleware - INFO - Response: 200 in 3.237s
+2026-04-11 20:54:11,708 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:54:14,183 - services - ERROR - Error processing chat request: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:54:14,186 - middleware - INFO - Response: 200 in 2.478s
+2026-04-11 20:55:55,903 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:55:58,682 - services - ERROR - Error processing chat request: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:55:58,683 - middleware - INFO - Response: 200 in 2.780s
+2026-04-11 20:56:42,450 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:57:51,488 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:57:54,259 - services - ERROR - Error processing chat request: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:57:54,261 - middleware - INFO - Response: 200 in 2.772s
+2026-04-11 20:58:00,032 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:58:02,764 - services - ERROR - Error processing chat request: ask_groq() missing 1 required positional argument: 'question'
+2026-04-11 20:58:02,766 - middleware - INFO - Response: 200 in 2.735s
+2026-04-11 20:58:42,385 - app - INFO - Logging configured with level: INFO
+2026-04-11 20:59:04,633 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:59:09,062 - middleware - INFO - Response: 200 in 4.429s
+2026-04-11 20:59:12,936 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 20:59:16,781 - middleware - INFO - Response: 200 in 3.844s
+2026-04-11 20:59:51,550 - app - INFO - Logging configured with level: INFO
+2026-04-11 21:00:42,943 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-11 21:00:42,947 - middleware - INFO - Response: 200 in 0.004s
+2026-04-11 21:00:52,667 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 21:00:56,366 - middleware - INFO - Response: 200 in 3.699s
+2026-04-11 21:01:19,592 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-11 21:01:23,383 - middleware - INFO - Response: 200 in 3.791s
+2026-04-11 21:01:35,262 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-04-11 21:01:35,263 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 21:01:36,127 - middleware - INFO - Request: POST /api/compounds from 127.0.0.1
+2026-04-11 21:01:36,128 - middleware - INFO - Response: 200 in 0.001s
+2026-04-11 21:01:36,815 - middleware - INFO - Request: POST /api/papers from 127.0.0.1
+2026-04-11 21:01:36,815 - middleware - INFO - Response: 200 in 0.001s
+2026-04-19 02:06:39,852 - app - INFO - Logging configured with level: INFO
+2026-04-19 02:06:39,855 - app - INFO - Logging configured with level: INFO
+2026-04-19 02:08:46,636 - app - INFO - Logging configured with level: INFO
+2026-04-19 02:08:46,639 - app - INFO - Logging configured with level: INFO
+2026-04-19 02:08:53,054 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-04-19 02:08:53,055 - middleware - INFO - Response: 200 in 0.001s
+2026-04-19 02:10:47,384 - app - INFO - Logging configured with level: INFO
+2026-04-19 02:10:47,387 - app - INFO - Logging configured with level: INFO
+2026-04-19 02:11:18,946 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-19 02:11:18,949 - middleware - INFO - Response: 200 in 0.003s
+2026-04-19 02:11:52,788 - middleware - INFO - Request: POST /api/papers from 127.0.0.1
+2026-04-19 02:11:52,790 - middleware - INFO - Response: 200 in 0.002s
+2026-04-19 02:11:53,797 - middleware - INFO - Request: GET /api/memory from 127.0.0.1
+2026-04-19 02:11:53,797 - middleware - INFO - Response: 200 in 0.001s
+2026-04-19 02:12:05,483 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-19 02:12:06,633 - services - ERROR - Error processing chat request: 'str' object has no attribute 'get'
+2026-04-19 02:12:06,637 - middleware - INFO - Response: 200 in 1.154s
+2026-04-30 11:35:12,815 - app - INFO - Logging configured with level: INFO
+2026-04-30 11:42:18,747 - app - INFO - Logging configured with level: INFO
+2026-04-30 11:42:49,236 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-04-30 11:42:49,236 - middleware - INFO - Response: 200 in 0.000s
+2026-04-30 14:55:03,998 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 14:55:05,339 - services - ERROR - Error processing chat request: 'str' object has no attribute 'get'
+2026-04-30 14:55:05,350 - middleware - INFO - Response: 200 in 1.351s
+2026-04-30 15:58:59,418 - app - INFO - Logging configured with level: INFO
+2026-04-30 16:01:24,112 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-30 16:01:24,115 - middleware - INFO - Response: 200 in 0.003s
+2026-04-30 16:01:47,823 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 16:01:51,096 - services - ERROR - Error processing chat request: 'str' object has no attribute 'get'
+2026-04-30 16:01:51,101 - middleware - INFO - Response: 200 in 3.279s
+2026-04-30 16:05:09,073 - app - INFO - Logging configured with level: INFO
+2026-04-30 16:05:28,934 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-04-30 16:05:28,934 - middleware - INFO - Response: 200 in 0.000s
+2026-04-30 16:05:59,890 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 16:06:00,865 - services - ERROR - Error processing chat request: 'str' object has no attribute 'get'
+2026-04-30 16:06:00,868 - middleware - INFO - Response: 200 in 0.977s
+2026-04-30 16:06:15,868 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 16:06:16,909 - services - ERROR - Error processing chat request: 'str' object has no attribute 'get'
+2026-04-30 16:06:16,913 - middleware - INFO - Response: 200 in 1.045s
+2026-04-30 16:13:06,725 - app - INFO - Logging configured with level: INFO
+2026-04-30 16:13:24,292 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 16:13:27,209 - middleware - INFO - Response: 200 in 2.917s
+2026-04-30 16:13:50,478 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 16:13:54,166 - middleware - INFO - Response: 200 in 3.688s
+2026-04-30 16:14:09,793 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 16:14:12,667 - middleware - INFO - Response: 200 in 2.874s
+2026-04-30 16:14:42,289 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-30 16:14:42,291 - middleware - INFO - Response: 200 in 0.001s
+2026-04-30 16:14:59,403 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 16:15:00,954 - middleware - INFO - Response: 200 in 1.551s
+2026-04-30 16:15:57,483 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 16:16:00,145 - middleware - INFO - Response: 200 in 2.663s
+2026-04-30 17:28:31,561 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-30 17:28:31,562 - middleware - INFO - Response: 200 in 0.001s
+2026-04-30 17:38:19,047 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-30 17:38:19,047 - middleware - INFO - Response: 200 in 0.001s
+2026-04-30 21:39:39,141 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 21:39:42,699 - middleware - INFO - Response: 200 in 3.559s
+2026-04-30 21:39:59,832 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 21:40:02,554 - middleware - INFO - Response: 200 in 2.722s
+2026-04-30 23:18:17,372 - app - INFO - Logging configured with level: INFO
+2026-04-30 23:18:17,375 - app - INFO - Logging configured with level: INFO
+2026-04-30 23:18:41,431 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-04-30 23:18:41,432 - middleware - INFO - Response: 200 in 0.002s
+2026-04-30 23:19:04,874 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 23:19:08,573 - middleware - INFO - Response: 200 in 3.699s
+2026-04-30 23:19:29,486 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-04-30 23:19:33,518 - middleware - INFO - Response: 200 in 4.032s
+2026-05-02 00:29:15,139 - app - INFO - Logging configured with level: INFO
+2026-05-02 00:29:19,911 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-02 00:29:19,911 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-05-02 00:29:19,912 - middleware - INFO - Response: 200 in 0.000s
+2026-05-02 00:29:39,454 - middleware - INFO - Response: 200 in 19.543s
+2026-05-02 00:30:02,708 - app - INFO - Logging configured with level: INFO
+2026-05-02 00:30:12,327 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-02 00:30:40,617 - middleware - INFO - Response: 200 in 28.290s
+2026-05-02 02:25:12,019 - app - INFO - Logging configured with level: INFO
+2026-05-02 02:25:22,214 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-05-02 02:25:22,215 - middleware - INFO - Response: 200 in 0.001s
+2026-05-02 02:25:22,440 - app - INFO - Logging configured with level: INFO
+2026-05-02 02:25:22,442 - app - INFO - Logging configured with level: INFO
+2026-05-02 02:32:57,318 - app - INFO - Logging configured with level: INFO
+2026-05-02 02:32:57,320 - app - INFO - Logging configured with level: INFO
+2026-05-02 02:34:22,486 - app - INFO - Logging configured with level: INFO
+2026-05-02 02:34:22,488 - app - INFO - Logging configured with level: INFO
+2026-05-02 02:34:51,694 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-02 02:34:51,696 - middleware - INFO - Response: 200 in 0.002s
+2026-05-02 02:34:55,684 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-02 02:34:56,859 - sentence_transformers.base.model - INFO - No device provided, using mps
+2026-05-02 02:34:57,145 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-02 02:34:57,420 - sentence_transformers.base.model - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-02 02:35:03,990 - middleware - INFO - Response: 200 in 8.306s
+2026-05-02 02:35:45,950 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-02 02:35:51,598 - middleware - INFO - Response: 200 in 5.648s
+2026-05-02 02:36:14,506 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-02 02:36:16,667 - middleware - INFO - Response: 200 in 2.161s
+2026-05-02 03:05:54,041 - app - INFO - Logging configured with level: INFO
+2026-05-02 03:05:54,043 - app - INFO - Logging configured with level: INFO
+2026-05-02 03:06:29,523 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-02 03:06:29,525 - middleware - INFO - Response: 200 in 0.002s
+2026-05-02 03:06:34,919 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-02 03:06:36,050 - sentence_transformers.base.model - INFO - No device provided, using mps
+2026-05-02 03:06:36,761 - sentence_transformers.base.model - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-02 03:06:36,997 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-02 03:06:43,291 - middleware - INFO - Response: 200 in 8.372s
+2026-05-02 03:07:43,559 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-02 03:07:45,478 - middleware - INFO - Response: 200 in 1.919s
+2026-05-02 03:08:45,079 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-02 03:08:47,409 - middleware - INFO - Response: 200 in 2.330s
+2026-05-02 03:08:58,362 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-02 03:09:00,303 - middleware - INFO - Response: 200 in 1.941s
+2026-05-07 22:44:37,120 - app - INFO - Logging configured with level: INFO
+2026-05-07 22:44:37,122 - app - INFO - Logging configured with level: INFO
+2026-05-07 22:45:47,235 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-07 22:45:47,237 - middleware - INFO - Response: 200 in 0.002s
+2026-05-07 22:47:05,960 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-07 22:47:23,246 - sentence_transformers.base.model - INFO - No device provided, using mps
+2026-05-07 22:47:23,960 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-07 22:47:23,977 - sentence_transformers.base.model - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-07 22:47:30,960 - middleware - INFO - Response: 200 in 25.000s
+2026-05-07 22:48:13,274 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-07 22:48:15,500 - middleware - INFO - Response: 200 in 2.226s
+2026-05-07 22:48:29,138 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-07 22:48:32,160 - middleware - INFO - Response: 200 in 3.022s
+2026-05-07 22:48:56,480 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-07 22:48:58,329 - middleware - INFO - Response: 200 in 1.849s
+2026-05-07 22:49:58,096 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-07 22:50:17,810 - middleware - INFO - Response: 200 in 19.714s
+2026-05-09 11:44:08,536 - app - INFO - Logging configured with level: INFO
+2026-05-09 11:44:08,538 - app - INFO - Logging configured with level: INFO
+2026-05-09 11:49:54,491 - app - INFO - Logging configured with level: INFO
+2026-05-09 11:50:44,711 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-09 11:50:44,714 - middleware - INFO - Response: 200 in 0.003s
+2026-05-09 11:50:55,978 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-09 11:51:17,873 - sentence_transformers.base.model - INFO - No device provided, using mps
+2026-05-09 11:51:18,454 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-09 11:51:18,467 - sentence_transformers.base.model - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-05-09 11:51:26,202 - middleware - INFO - Response: 200 in 30.225s
+2026-05-09 11:51:34,411 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-09 11:51:56,002 - middleware - INFO - Response: 200 in 21.591s
+2026-05-09 11:52:09,744 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-09 11:52:27,781 - middleware - INFO - Response: 200 in 18.037s
+2026-05-09 11:57:01,670 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-09 11:57:03,939 - middleware - INFO - Response: 200 in 2.270s
+2026-05-09 11:57:51,756 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-09 11:57:53,965 - middleware - INFO - Response: 200 in 2.209s
+2026-05-09 11:59:21,413 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-09 11:59:23,971 - middleware - INFO - Response: 200 in 2.557s
+2026-05-09 12:00:06,247 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-09 12:00:08,516 - middleware - INFO - Response: 200 in 2.269s
+2026-05-09 12:09:31,436 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-09 12:09:31,438 - middleware - INFO - Response: 200 in 0.002s
+2026-05-09 12:24:02,972 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-09 12:24:02,973 - middleware - INFO - Response: 200 in 0.001s
+2026-05-09 22:56:19,301 - app - INFO - Logging configured with level: INFO
+2026-05-09 22:58:14,603 - app - INFO - Logging configured with level: INFO
+2026-05-09 22:58:16,579 - app - INFO - Logging configured with level: INFO
+2026-05-09 22:58:16,589 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-05-09 22:58:16,589 - middleware - INFO - Response: 200 in 0.000s
+2026-05-09 22:58:16,590 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-09 22:58:16,592 - middleware - INFO - Response: 200 in 0.002s
+2026-05-09 22:58:16,593 - middleware - INFO - Request: GET /api/memory from 127.0.0.1
+2026-05-09 22:58:16,595 - middleware - INFO - Response: 200 in 0.002s
+2026-05-09 22:58:36,090 - app - INFO - Logging configured with level: INFO
+2026-05-09 22:58:48,687 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-05-09 22:58:48,687 - middleware - INFO - Response: 200 in 0.001s
+2026-05-09 23:00:46,343 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-05-09 23:00:46,346 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-09 23:00:46,350 - middleware - INFO - Request: POST /api/structures/search from 127.0.0.1
+2026-05-09 23:00:47,286 - middleware - INFO - Response: 200 in 0.936s
+2026-05-09 23:00:48,634 - middleware - INFO - Response: 200 in 2.291s
+2026-05-09 23:00:54,397 - middleware - INFO - Response: 200 in 8.051s
+2026-05-09 23:02:13,384 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:02:23,629 - middleware - INFO - Request: GET /api/structures/download/4XXS from 127.0.0.1
+2026-05-09 23:02:24,677 - middleware - INFO - Response: 200 in 1.048s
+2026-05-09 23:02:24,697 - middleware - INFO - Request: POST /api/dock from 127.0.0.1
+2026-05-09 23:02:25,962 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:02:26,066 - middleware - INFO - Response: 200 in 1.369s
+2026-05-09 23:02:36,282 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:02:54,379 - middleware - INFO - Request: GET /api/structures/file/4XXS.pdb from 127.0.0.1
+2026-05-09 23:02:54,379 - middleware - INFO - Response: 200 in 0.001s
+2026-05-09 23:02:54,393 - middleware - INFO - Request: GET /api/structures/file/verubecestat_ligand_fallback_placed.pdb from 127.0.0.1
+2026-05-09 23:02:54,393 - middleware - INFO - Response: 200 in 0.000s
+2026-05-09 23:03:11,702 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:03:19,094 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:03:31,246 - middleware - INFO - Request: POST /api/dock from 127.0.0.1
+2026-05-09 23:03:31,247 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-05-09 23:03:31,247 - middleware - INFO - Response: 200 in 0.000s
+2026-05-09 23:03:31,490 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-09 23:03:32,525 - middleware - INFO - Response: 200 in 1.278s
+2026-05-09 23:03:41,728 - middleware - INFO - Response: 200 in 10.238s
+2026-05-09 23:05:26,237 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:05:26,239 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:06:32,068 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:06:41,107 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:06:42,934 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-09 23:06:49,420 - middleware - INFO - Response: 200 in 6.486s
+2026-05-09 23:06:51,988 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-05-09 23:06:51,988 - middleware - INFO - Response: 200 in 0.000s
+2026-05-09 23:07:04,129 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-05-09 23:07:05,327 - middleware - INFO - Response: 200 in 1.197s
+2026-05-09 23:07:09,031 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-05-09 23:07:10,052 - middleware - INFO - Response: 200 in 1.020s
+2026-05-09 23:07:11,410 - middleware - INFO - Request: POST /api/papers from 127.0.0.1
+2026-05-09 23:07:12,541 - middleware - INFO - Response: 200 in 1.131s
+2026-05-09 23:08:03,792 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:08:18,014 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-09 23:08:18,020 - middleware - INFO - Response: 200 in 0.006s
+2026-05-09 23:08:30,012 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:10:36,569 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:13:49,768 - app - INFO - Logging configured with level: INFO
+2026-05-09 23:14:05,361 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-09 23:14:05,364 - middleware - INFO - Response: 200 in 0.003s
+2026-05-10 00:35:22,183 - app - INFO - Logging configured with level: INFO
+2026-05-10 01:02:20,016 - app - INFO - Logging configured with level: INFO
+2026-05-10 01:07:42,866 - app - INFO - Logging configured with level: INFO
+2026-05-10 01:07:42,876 - middleware - INFO - Request: POST /api/compounds from 127.0.0.1
+2026-05-10 01:07:42,876 - middleware - INFO - Response: 200 in 0.000s
+2026-05-18 16:31:46,960 - app - INFO - Logging configured with level: INFO
+2026-05-18 16:32:10,923 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-05-18 16:32:10,924 - middleware - INFO - Response: 200 in 0.001s
+2026-05-18 16:32:54,957 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-18 16:32:54,960 - middleware - INFO - Response: 200 in 0.003s
+2026-05-18 16:35:57,745 - middleware - INFO - Request: GET /api/health from 127.0.0.1
+2026-05-18 16:35:57,745 - middleware - INFO - Response: 200 in 0.000s
+2026-05-18 16:36:14,681 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-18 16:36:14,682 - middleware - INFO - Request: POST /api/papers from 127.0.0.1
+2026-05-18 16:36:17,086 - middleware - INFO - Response: 200 in 2.403s
+2026-05-18 16:36:25,385 - middleware - INFO - Response: 200 in 10.704s
+2026-05-18 16:36:33,882 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-18 16:36:42,874 - middleware - INFO - Response: 200 in 8.992s
+2026-05-18 16:37:06,111 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-18 16:37:06,112 - middleware - INFO - Response: 200 in 0.000s
+2026-05-18 16:37:06,121 - middleware - INFO - Request: POST /api/rag from 127.0.0.1
+2026-05-18 16:37:06,121 - middleware - INFO - Response: 200 in 0.000s
+2026-05-18 16:37:27,069 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-18 16:37:27,074 - middleware - INFO - Response: 200 in 0.005s
+2026-05-18 16:37:32,756 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-18 16:37:35,094 - middleware - INFO - Response: 200 in 2.337s
+2026-05-18 16:37:46,626 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-18 16:37:55,734 - middleware - INFO - Request: GET /api/config from 127.0.0.1
+2026-05-18 16:37:55,735 - middleware - INFO - Response: 200 in 0.001s
+2026-05-18 16:37:59,426 - middleware - INFO - Request: POST /api/chat from 127.0.0.1
+2026-05-18 16:38:31,010 - middleware - INFO - Response: 200 in 44.384s
+2026-05-18 16:38:42,689 - middleware - INFO - Response: 200 in 43.263s
